@@ -1,0 +1,5 @@
+OurBalance — 200-image master package
+
+Extract the ZIP; do not upload the ZIP itself. Upload index.html and ourbalance-recipe-master-working.json to the root of the existing OurBalance repository. Upload the contents of photos/ into the repository photos/ directory (preserve the directory and exact filenames). Replace matching files, do not delete your repository. Commit and check GitHub Pages deployment, then refresh the app.
+
+All 200 image files are included, including 30 breakfast photos. Existing layout and HTML unchanged from the 175-image checkpoint. AI-generated imagery is illustrative, not tested against a cooked recipe; some ingredients and garnishes differ. Detailed cooking instructions remain at 96/200 revised. Live GitHub display not verified.
